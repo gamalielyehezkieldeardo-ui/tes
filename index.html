@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh Halaman dengan Iklan KielAds</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    /* Wadah agar posisi iklan rapi dan berada di tengah */
+    .ad-container {
+      text-align: center;
+      margin: 20px 0;
+      padding: 10px;
+      background-color: #fafafa;
+      border: 1px dashed #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Judul Website Anda</h1>
+  </header>
+
+  <div class="container">
+    <!-- SLOT IKLAN BANNER ATAS (Cocok untuk ukuran 728x90) -->
+    <div class="ad-container">
+      <div class="kielads-zone" data-zone="banner" data-publisher="KA-C0IPDVQ9"></div>
+    </div>
+
+    <h2>Judul Artikel atau Konten Utama</h2>
+    <p>Ini adalah contoh paragraf konten halaman website Anda. Anda bisa meletakkan kode iklan sebelum konten, di tengah artikel, atau di bagian bawah.</p>
+
+    <!-- SLOT IKLAN BANNER TENGAH/BAWAH (Cocok untuk ukuran 300x250) -->
+    <div class="ad-container">
+      <div class="kielads-zone" data-zone="banner" data-publisher="KA-C0IPDVQ9"></div>
+    </div>
+
+    <p>Paragraf lanjutan konten website Anda.</p>
+  </div>
+
+  <!-- SCRIPT PEMUAT IKLAN (Cukup dipasang 1 kali di bagian bawah sebelum </body>) -->
+  <script async src="https://kielads.netlify.app/ad-loader.js"></script>
+
+</body>
+</html>
